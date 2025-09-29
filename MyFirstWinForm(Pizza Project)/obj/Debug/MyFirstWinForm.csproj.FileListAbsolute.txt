@@ -1,0 +1,29 @@
+C:\Projects\MyFirstWinForm\bin\Debug\MyFirstWinForm.exe.config
+C:\Projects\MyFirstWinForm\bin\Debug\MyFirstWinForm.exe
+C:\Projects\MyFirstWinForm\bin\Debug\MyFirstWinForm.pdb
+C:\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.csproj.AssemblyReference.cache
+C:\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.Properties.Resources.resources
+C:\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.csproj.GenerateResource.cache
+C:\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.csproj.CoreCompileInputs.cache
+C:\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.exe
+C:\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.pdb
+C:\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.Form1.resources
+C:\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.frmMain.resources
+C:\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.frmMessageBow.resources
+C:\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.frmCheckRadioGroup.resources
+C:\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.fmrPizzaOrder.resources
+D:\ابو هدود\Projects\MyFirstWinForm\bin\Debug\MyFirstWinForm.exe.config
+D:\ابو هدود\Projects\MyFirstWinForm\bin\Debug\MyFirstWinForm.exe
+D:\ابو هدود\Projects\MyFirstWinForm\bin\Debug\MyFirstWinForm.pdb
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.csproj.AssemblyReference.cache
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.exe.config
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.Form1.resources
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.frmCheckRadioGroup.resources
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.frmMain.resources
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.frmMessageBow.resources
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.fmrPizzaOrder.resources
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.Properties.Resources.resources
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.csproj.GenerateResource.cache
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.csproj.CoreCompileInputs.cache
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.exe
+D:\ابو هدود\Projects\MyFirstWinForm\obj\Debug\MyFirstWinForm.pdb
